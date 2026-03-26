@@ -1,0 +1,10 @@
+event_type,target_url,status,success_rate,last_triggered,retry_count,last_error
+record.created,https://hooks.slack.com/services/T01/B01,active,99,2026-03-26 09:30,0,
+record.updated,https://hooks.zapier.com/hooks/catch/123,active,98,2026-03-26 09:28,0,
+deal.stage_changed,https://api.intercom.io/webhooks/456,active,97,2026-03-26 09:15,0,
+contact.merged,https://hooks.slack.com/services/T01/B02,failing,45,2026-03-26 08:00,12,Connection timeout after 30s
+note.created,https://api.linear.app/webhooks/789,active,100,2026-03-26 09:20,0,
+task.completed,https://hooks.zapier.com/hooks/catch/456,failing,30,2026-03-26 07:45,18,HTTP 502 Bad Gateway
+enrichment.completed,https://api.segment.io/v1/track,active,96,2026-03-26 09:10,1,
+list.entry_added,https://api.mailchimp.com/webhooks/abc,disabled,0,2026-03-24 12:00,0,Disabled - integration paused
+workflow.triggered,https://hooks.slack.com/services/T01/B03,active,99,2026-03-26 09:25,0,

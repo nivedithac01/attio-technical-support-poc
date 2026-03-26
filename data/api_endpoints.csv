@@ -1,0 +1,13 @@
+endpoint,method,status,latency_ms,last_checked
+/v2/objects/contacts,GET,healthy,45,2026-03-26 09:30
+/v2/objects/deals,GET,healthy,52,2026-03-26 09:30
+/v2/objects/companies,GET,healthy,48,2026-03-26 09:30
+/v2/lists,GET,healthy,38,2026-03-26 09:30
+/v2/webhooks,POST,healthy,62,2026-03-26 09:30
+/v2/notes,POST,healthy,55,2026-03-26 09:30
+/v2/tasks,GET,degraded,890,2026-03-26 09:30
+/v2/enrichment,POST,degraded,1250,2026-03-26 09:30
+/v2/import/csv,POST,healthy,320,2026-03-26 09:30
+/v2/automations/triggers,GET,down,0,2026-03-26 09:30
+/v2/oauth/token,POST,healthy,78,2026-03-26 09:30
+/v2/search,POST,healthy,110,2026-03-26 09:30

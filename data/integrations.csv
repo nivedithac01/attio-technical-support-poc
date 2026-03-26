@@ -1,0 +1,13 @@
+name,type,status,last_sync,error_message
+Zapier - Deal Sync,automation,active,2026-03-26 09:30,
+Intercom - Conversations,messaging,active,2026-03-26 09:25,
+Linear - Issue Tracker,project_mgmt,active,2026-03-26 09:20,
+Slack - Notifications,messaging,active,2026-03-26 09:28,
+Google Calendar,productivity,error,2026-03-25 18:00,OAuth token refresh failed - invalid_grant
+HubSpot - Contact Sync,crm,active,2026-03-26 09:15,
+Salesforce - Leads,crm,error,2026-03-25 22:00,API rate limit exceeded - retry after 3600s
+Segment - Events,analytics,active,2026-03-26 09:10,
+Mailchimp - Lists,email,paused,2026-03-24 12:00,Paused by customer
+Notion - Knowledge Base,documentation,active,2026-03-26 08:45,
+Stripe - Payments,billing,active,2026-03-26 09:00,
+Typeform - Forms,data_collection,error,2026-03-26 01:00,Webhook signature validation failed
